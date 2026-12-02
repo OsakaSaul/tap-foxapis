@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tap-foxapis"
+version = "0.1.0"
+description = "Singer tap for FoxAPIs: Form D raises, layoff records and executive changes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["singer", "meltano", "tap", "foxapis", "elt", "company-data"]
+dependencies = ["singer-sdk>=0.40"]
+
+[project.optional-dependencies]
+dev = ["pytest", "responses"]
+
+[project.urls]
+Homepage = "https://foxapis.com/docs"
+Repository = "https://github.com/OsakaSaul/tap-foxapis"
+Issues = "https://github.com/OsakaSaul/tap-foxapis/issues"
+
+[project.scripts]
+tap-foxapis = "tap_foxapis.tap:TapFoxAPIs.cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tap_foxapis"]
+
+[tool.hatch.build.targets.sdist]
+include = ["tap_foxapis/", "tests/", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
