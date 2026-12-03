@@ -1,6 +1,6 @@
 # tap-foxapis
 
-A [Singer](https://www.singer.io) tap for [FoxAPIs](https://foxapis.com/docs), built with the [Meltano Singer SDK](https://sdk.meltano.com). It reads three sourced record sets into your warehouse.
+A [Singer](https://www.singer.io) tap for [FoxAPIs](https://foxapis.com/docs?ref=gh-singer-tap), built with the [Meltano Singer SDK](https://sdk.meltano.com). It reads three sourced record sets into your warehouse.
 
 | Stream | What it holds | Incremental by |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ A [Singer](https://www.singer.io) tap for [FoxAPIs](https://foxapis.com/docs), b
 | `layoffs` | US layoff records with company, place, headcount and the notice link | `date` |
 | `executive_changes` | Executive appointments and departures, one record per filing | `filed` |
 
-Each record returned is charged in credits from the account of your key; what a call costs is listed at https://foxapis.com/pricing . A request that returns nothing is not charged. A key with free starting credits: https://foxapis.com/trial . Start with a recent `start_date` and a small `page_size`.
+Each record returned is charged in credits from the account of your key; what a call costs is listed at https://foxapis.com/pricing?ref=gh-singer-tap . A request that returns nothing is not charged. A key with free starting credits: https://foxapis.com/trial?ref=gh-singer-tap . Start with a recent `start_date` and a small `page_size`.
 
 ## Install
 
