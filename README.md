@@ -51,7 +51,7 @@ The tests replace the HTTP answers and need no key. The REST reference is https:
 
 ## Not for
 
-Do not use these records to decide on credit, employment, housing or insurance eligibility.
+Do not use these records to decide on credit, housing or insurance eligibility.
 
 ## License
 
